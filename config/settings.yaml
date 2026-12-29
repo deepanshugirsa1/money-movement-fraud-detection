@@ -1,0 +1,55 @@
+# One place for dates, rule thresholds and cost assumptions.
+start_date: "2026-01-01"
+days: 180
+warmup_days: 30          # features need history, so the first month is never scored
+label_lag_days: 21       # fraud is confirmed up to three weeks late
+holdout_start_day: 120   # thresholds are chosen on days 30 to 98 and judged on days 120 to 179
+
+# Assumptions, not measurements. Change them and retune.
+costs:
+  review_usd: 8          # analyst time for one held withdrawal
+  friction_usd: 25       # cost of holding a good customer's money
+max_good_held_per_1000: 10   # at most 1% of good withdrawals may be held
+
+shared_device_cap: 40    # more accounts than this is a library or shop, not a ring
+
+# start: thresholds set by hand, used as the comparison
+# grid:  values the tuner may choose from
+rules:
+  unseasoned_funds:
+    why: "Most of the withdrawal is ACH money that could still be returned"
+    start: {min_unsettled_share: 0.5, max_hours_since_deposit: 72, max_account_age_days: 100000, max_bank_age_hours: 1000000, min_amount_usd: 0}
+    grid:
+      min_unsettled_share: [0.5, 0.7, 0.9]
+      max_hours_since_deposit: [24, 48, 96]
+      max_account_age_days: [30, 90, 100000]
+      max_bank_age_hours: [72, 720, 1000000]
+      min_amount_usd: [0, 250, 500, 1000, 2000]
+  account_takeover:
+    why: "New device and new payout bank on an established account"
+    start: {max_device_age_hours: 72, max_bank_age_hours: 72, min_amount_usd: 0}
+    grid:
+      max_device_age_hours: [6, 24, 48, 72]
+      max_bank_age_hours: [6, 24, 48, 72]
+      min_amount_usd: [0, 250, 500, 1000, 2000]
+  credential_burst:
+    why: "Failed logins, then money out from a device not seen before"
+    start: {min_failed_logins: 3, max_device_age_hours: 72}
+    grid:
+      min_failed_logins: [3, 5, 8]
+      max_device_age_hours: [6, 24, 72]
+  shared_destination:
+    why: "Several accounts pay out to one bank account"
+    start: {min_accounts_on_bank: 3}
+    grid:
+      min_accounts_on_bank: [3, 4, 6, 8]
+  shared_device:
+    why: "Several accounts move money from one device"
+    start: {min_accounts_on_device: 3}
+    grid:
+      min_accounts_on_device: [3, 4, 6, 8]
+  linked_to_confirmed_fraud:
+    why: "Shares a device or bank with an account already confirmed as fraud"
+    start: {min_confirmed_links: 1}
+    grid:
+      min_confirmed_links: [1, 2]

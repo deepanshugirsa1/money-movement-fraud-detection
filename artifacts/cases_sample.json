@@ -1,0 +1,2140 @@
+[
+  {
+    "accounts": 12,
+    "total_usd": 60053.52,
+    "status": "waiting_for_review",
+    "transfer_ids": [
+      2436215,
+      2450827,
+      2454229,
+      2469551,
+      2481168,
+      2481729,
+      2524122,
+      2526710,
+      2560397,
+      2565449,
+      2580600,
+      2583277,
+      2618880,
+      2623635,
+      2634331,
+      2650021,
+      2652674,
+      2653469,
+      2677570,
+      2685291,
+      2688258,
+      2695939,
+      2702781,
+      2711313,
+      2716215,
+      2722212,
+      2726440,
+      2726710,
+      2738102,
+      2749025,
+      2755251,
+      2790743,
+      2810478,
+      2816443,
+      2842333,
+      2843386,
+      2856866,
+      2886827,
+      2895255,
+      2897091,
+      2902074,
+      2921826,
+      2942820
+    ],
+    "evidence": [
+      {
+        "id": "E1",
+        "kind": "activity",
+        "facts": {
+          "withdrawals": 43,
+          "total_usd": 60053.52,
+          "accounts": 12
+        }
+      },
+      {
+        "id": "E2",
+        "kind": "window",
+        "facts": {
+          "first": "2026-05-28",
+          "last": "2026-06-24"
+        }
+      },
+      {
+        "id": "E3",
+        "kind": "rules",
+        "facts": {
+          "shared_destination": 43,
+          "linked_to_confirmed_fraud": 24,
+          "shared_device": 23,
+          "unseasoned_funds": 13
+        }
+      },
+      {
+        "id": "E4",
+        "kind": "links",
+        "facts": {
+          "payout_banks": 2,
+          "devices": 12,
+          "most_accounts_on_one_bank": 6
+        }
+      },
+      {
+        "id": "E5",
+        "kind": "history",
+        "facts": {
+          "earlier_confirmed_links": 11,
+          "failed_logins_24h": 1
+        }
+      }
+    ],
+    "summary": "12 account(s) requested 43 withdrawal(s) worth $60,053.52 [E1].\nThe activity ran from 2026-05-28 to 2026-06-24 [E2].\nRules that held the money: shared destination (43), linked to confirmed fraud (24), shared device (23), unseasoned funds (13) [E3].\nThe money was headed to 2 bank account(s) from 12 device(s) [E4].\nThese accounts share a bank or device with 11 earlier confirmed account(s) [E5].",
+    "drafter": "template_draft",
+    "rejected_draft_issues": [],
+    "case_id": "CASE-00001"
+  },
+  {
+    "accounts": 12,
+    "total_usd": 60006.43,
+    "status": "waiting_for_review",
+    "transfer_ids": [
+      2102775,
+      2117837,
+      2130742,
+      2145761,
+      2178367,
+      2179901,
+      2221015,
+      2270964,
+      2296392,
+      2330576,
+      2334805,
+      2335115,
+      2337048,
+      2358465,
+      2374981,
+      2383862,
+      2385114,
+      2396091,
+      2410202,
+      2411907,
+      2411963,
+      2422836,
+      2424295,
+      2448556,
+      2458749,
+      2460982,
+      2472949,
+      2474579,
+      2486650,
+      2500075,
+      2500553,
+      2504617,
+      2531870,
+      2532270,
+      2565589,
+      2565719,
+      2576375,
+      2579911,
+      2580113,
+      2590914,
+      2594283,
+      2597067
+    ],
+    "evidence": [
+      {
+        "id": "E1",
+        "kind": "activity",
+        "facts": {
+          "withdrawals": 42,
+          "total_usd": 60006.43,
+          "accounts": 12
+        }
+      },
+      {
+        "id": "E2",
+        "kind": "window",
+        "facts": {
+          "first": "2026-05-10",
+          "last": "2026-06-06"
+        }
+      },
+      {
+        "id": "E3",
+        "kind": "rules",
+        "facts": {
+          "linked_to_confirmed_fraud": 32,
+          "shared_destination": 28,
+          "shared_device": 26,
+          "unseasoned_funds": 19,
+          "account_takeover": 1
+        }
+      },
+      {
+        "id": "E4",
+        "kind": "links",
+        "facts": {
+          "payout_banks": 2,
+          "devices": 9,
+          "most_accounts_on_one_bank": 8
+        }
+      },
+      {
+        "id": "E5",
+        "kind": "history",
+        "facts": {
+          "earlier_confirmed_links": 11,
+          "failed_logins_24h": 1
+        }
+      }
+    ],
+    "summary": "12 account(s) requested 42 withdrawal(s) worth $60,006.43 [E1].\nThe activity ran from 2026-05-10 to 2026-06-06 [E2].\nRules that held the money: linked to confirmed fraud (32), shared destination (28), shared device (26), unseasoned funds (19), account takeover (1) [E3].\nThe money was headed to 2 bank account(s) from 9 device(s) [E4].\nThese accounts share a bank or device with 11 earlier confirmed account(s) [E5].",
+    "drafter": "template_draft",
+    "rejected_draft_issues": [],
+    "case_id": "CASE-00002"
+  },
+  {
+    "accounts": 12,
+    "total_usd": 53542.39,
+    "status": "waiting_for_review",
+    "transfer_ids": [
+      2065687,
+      2076273,
+      2078601,
+      2091990,
+      2095075,
+      2109831,
+      2117379,
+      2123647,
+      2134170,
+      2162584,
+      2166495,
+      2166725,
+      2182940,
+      2209474,
+      2211962,
+      2215600,
+      2216711,
+      2242312,
+      2248128,
+      2248735,
+      2380530,
+      2395154,
+      2411558,
+      2422370,
+      2432032,
+      2442611,
+      2444495,
+      2447818,
+      2457717,
+      2459720,
+      2464253,
+      2465195,
+      2487448,
+      2498101,
+      2506186,
+      2521226
+    ],
+    "evidence": [
+      {
+        "id": "E1",
+        "kind": "activity",
+        "facts": {
+          "withdrawals": 36,
+          "total_usd": 53542.39,
+          "accounts": 12
+        }
+      },
+      {
+        "id": "E2",
+        "kind": "window",
+        "facts": {
+          "first": "2026-05-08",
+          "last": "2026-06-02"
+        }
+      },
+      {
+        "id": "E3",
+        "kind": "rules",
+        "facts": {
+          "shared_destination": 36,
+          "unseasoned_funds": 20,
+          "linked_to_confirmed_fraud": 19,
+          "shared_device": 14
+        }
+      },
+      {
+        "id": "E4",
+        "kind": "links",
+        "facts": {
+          "payout_banks": 2,
+          "devices": 11,
+          "most_accounts_on_one_bank": 6
+        }
+      },
+      {
+        "id": "E5",
+        "kind": "history",
+        "facts": {
+          "earlier_confirmed_links": 10,
+          "failed_logins_24h": 1
+        }
+      }
+    ],
+    "summary": "12 account(s) requested 36 withdrawal(s) worth $53,542.39 [E1].\nThe activity ran from 2026-05-08 to 2026-06-02 [E2].\nRules that held the money: shared destination (36), unseasoned funds (20), linked to confirmed fraud (19), shared device (14) [E3].\nThe money was headed to 2 bank account(s) from 11 device(s) [E4].\nThese accounts share a bank or device with 10 earlier confirmed account(s) [E5].",
+    "drafter": "template_draft",
+    "rejected_draft_issues": [],
+    "case_id": "CASE-00003"
+  },
+  {
+    "accounts": 10,
+    "total_usd": 50833.62,
+    "status": "waiting_for_review",
+    "transfer_ids": [
+      2595038,
+      2612673,
+      2671350,
+      2697857,
+      2715968,
+      2733652,
+      2734580,
+      2751281,
+      2759117,
+      2765220,
+      2765577,
+      2767477,
+      2768006,
+      2779140,
+      2792658,
+      2814666,
+      2826929,
+      2845956,
+      2870661,
+      2871866,
+      2874870,
+      2879149,
+      2890850,
+      2904074,
+      2917319,
+      2923170,
+      2937996,
+      2955903,
+      2972077,
+      2973693,
+      2977119,
+      3002516,
+      3031333
+    ],
+    "evidence": [
+      {
+        "id": "E1",
+        "kind": "activity",
+        "facts": {
+          "withdrawals": 33,
+          "total_usd": 50833.62,
+          "accounts": 10
+        }
+      },
+      {
+        "id": "E2",
+        "kind": "window",
+        "facts": {
+          "first": "2026-06-06",
+          "last": "2026-06-29"
+        }
+      },
+      {
+        "id": "E3",
+        "kind": "rules",
+        "facts": {
+          "linked_to_confirmed_fraud": 24,
+          "shared_device": 23,
+          "unseasoned_funds": 14,
+          "account_takeover": 1
+        }
+      },
+      {
+        "id": "E4",
+        "kind": "links",
+        "facts": {
+          "payout_banks": 2,
+          "devices": 8,
+          "most_accounts_on_one_bank": 5
+        }
+      },
+      {
+        "id": "E5",
+        "kind": "history",
+        "facts": {
+          "earlier_confirmed_links": 8,
+          "failed_logins_24h": 2
+        }
+      }
+    ],
+    "summary": "10 account(s) requested 33 withdrawal(s) worth $50,833.62 [E1].\nThe activity ran from 2026-06-06 to 2026-06-29 [E2].\nRules that held the money: linked to confirmed fraud (24), shared device (23), unseasoned funds (14), account takeover (1) [E3].\nThe money was headed to 2 bank account(s) from 8 device(s) [E4].\nThese accounts share a bank or device with 8 earlier confirmed account(s) [E5].",
+    "drafter": "template_draft",
+    "rejected_draft_issues": [],
+    "case_id": "CASE-00004"
+  },
+  {
+    "accounts": 10,
+    "total_usd": 50168.84,
+    "status": "waiting_for_review",
+    "transfer_ids": [
+      2543662,
+      2569723,
+      2573182,
+      2575421,
+      2610062,
+      2625077,
+      2631503,
+      2647126,
+      2655011,
+      2683136,
+      2716604,
+      2727430,
+      2743109,
+      2745876,
+      2747056,
+      2752969,
+      2756342,
+      2761660,
+      2775047,
+      2792074,
+      2802750,
+      2805570,
+      2812588,
+      2818480,
+      2868304,
+      2909334,
+      2910492,
+      2920349,
+      2921084,
+      2934136,
+      2947077,
+      2954975,
+      2957863,
+      2969281,
+      2988750,
+      3000061
+    ],
+    "evidence": [
+      {
+        "id": "E1",
+        "kind": "activity",
+        "facts": {
+          "withdrawals": 36,
+          "total_usd": 50168.84,
+          "accounts": 10
+        }
+      },
+      {
+        "id": "E2",
+        "kind": "window",
+        "facts": {
+          "first": "2026-06-03",
+          "last": "2026-06-27"
+        }
+      },
+      {
+        "id": "E3",
+        "kind": "rules",
+        "facts": {
+          "shared_device": 29,
+          "linked_to_confirmed_fraud": 26,
+          "shared_destination": 24,
+          "unseasoned_funds": 16,
+          "account_takeover": 1,
+          "credential_burst": 1
+        }
+      },
+      {
+        "id": "E4",
+        "kind": "links",
+        "facts": {
+          "payout_banks": 2,
+          "devices": 4,
+          "most_accounts_on_one_bank": 6
+        }
+      },
+      {
+        "id": "E5",
+        "kind": "history",
+        "facts": {
+          "earlier_confirmed_links": 14,
+          "failed_logins_24h": 4
+        }
+      }
+    ],
+    "summary": "10 account(s) requested 36 withdrawal(s) worth $50,168.84 [E1].\nThe activity ran from 2026-06-03 to 2026-06-27 [E2].\nRules that held the money: shared device (29), linked to confirmed fraud (26), shared destination (24), unseasoned funds (16), account takeover (1), credential burst (1) [E3].\nThe money was headed to 2 bank account(s) from 4 device(s) [E4].\nThese accounts share a bank or device with 14 earlier confirmed account(s) [E5].",
+    "drafter": "template_draft",
+    "rejected_draft_issues": [],
+    "case_id": "CASE-00005"
+  },
+  {
+    "accounts": 12,
+    "total_usd": 49859.0,
+    "status": "waiting_for_review",
+    "transfer_ids": [
+      2385094,
+      2389316,
+      2416307,
+      2420432,
+      2437437,
+      2448772,
+      2450247,
+      2473545,
+      2478317,
+      2484166,
+      2494596,
+      2498343,
+      2506047,
+      2541212,
+      2554332,
+      2563837,
+      2567636,
+      2568627,
+      2569095,
+      2569474,
+      2578936,
+      2622198,
+      2639102,
+      2673474,
+      2692213,
+      2699077,
+      2718832,
+      2728748,
+      2755290,
+      2774960,
+      2802243,
+      2859086,
+      2860346,
+      2861420,
+      2863100,
+      2865123,
+      2933357
+    ],
+    "evidence": [
+      {
+        "id": "E1",
+        "kind": "activity",
+        "facts": {
+          "withdrawals": 37,
+          "total_usd": 49859.0,
+          "accounts": 12
+        }
+      },
+      {
+        "id": "E2",
+        "kind": "window",
+        "facts": {
+          "first": "2026-05-25",
+          "last": "2026-06-24"
+        }
+      },
+      {
+        "id": "E3",
+        "kind": "rules",
+        "facts": {
+          "shared_destination": 33,
+          "shared_device": 24,
+          "unseasoned_funds": 18,
+          "linked_to_confirmed_fraud": 16,
+          "account_takeover": 1
+        }
+      },
+      {
+        "id": "E4",
+        "kind": "links",
+        "facts": {
+          "payout_banks": 3,
+          "devices": 8,
+          "most_accounts_on_one_bank": 10
+        }
+      },
+      {
+        "id": "E5",
+        "kind": "history",
+        "facts": {
+          "earlier_confirmed_links": 17,
+          "failed_logins_24h": 1
+        }
+      }
+    ],
+    "summary": "12 account(s) requested 37 withdrawal(s) worth $49,859.00 [E1].\nThe activity ran from 2026-05-25 to 2026-06-24 [E2].\nRules that held the money: shared destination (33), shared device (24), unseasoned funds (18), linked to confirmed fraud (16), account takeover (1) [E3].\nThe money was headed to 3 bank account(s) from 8 device(s) [E4].\nThese accounts share a bank or device with 17 earlier confirmed account(s) [E5].",
+    "drafter": "template_draft",
+    "rejected_draft_issues": [],
+    "case_id": "CASE-00006"
+  },
+  {
+    "accounts": 8,
+    "total_usd": 47905.25,
+    "status": "waiting_for_review",
+    "transfer_ids": [
+      2513787,
+      2541147,
+      2559245,
+      2587108,
+      2605123,
+      2691449,
+      2724957,
+      2731046,
+      2740274,
+      2777453,
+      2784281,
+      2794752,
+      2806098,
+      2814256,
+      2822341,
+      2828008,
+      2839542,
+      2839975,
+      2848313,
+      2897572,
+      2906005,
+      2906204,
+      2945988,
+      2948037,
+      2953175,
+      2953544,
+      2954660,
+      2965400,
+      2997191
+    ],
+    "evidence": [
+      {
+        "id": "E1",
+        "kind": "activity",
+        "facts": {
+          "withdrawals": 29,
+          "total_usd": 47905.25,
+          "accounts": 8
+        }
+      },
+      {
+        "id": "E2",
+        "kind": "window",
+        "facts": {
+          "first": "2026-06-01",
+          "last": "2026-06-27"
+        }
+      },
+      {
+        "id": "E3",
+        "kind": "rules",
+        "facts": {
+          "shared_destination": 29,
+          "linked_to_confirmed_fraud": 24,
+          "shared_device": 17,
+          "unseasoned_funds": 14,
+          "account_takeover": 1
+        }
+      },
+      {
+        "id": "E4",
+        "kind": "links",
+        "facts": {
+          "payout_banks": 1,
+          "devices": 6,
+          "most_accounts_on_one_bank": 8
+        }
+      },
+      {
+        "id": "E5",
+        "kind": "history",
+        "facts": {
+          "earlier_confirmed_links": 7,
+          "failed_logins_24h": 1
+        }
+      }
+    ],
+    "summary": "8 account(s) requested 29 withdrawal(s) worth $47,905.25 [E1].\nThe activity ran from 2026-06-01 to 2026-06-27 [E2].\nRules that held the money: shared destination (29), linked to confirmed fraud (24), shared device (17), unseasoned funds (14), account takeover (1) [E3].\nThe money was headed to 1 bank account(s) from 6 device(s) [E4].\nThese accounts share a bank or device with 7 earlier confirmed account(s) [E5].",
+    "drafter": "template_draft",
+    "rejected_draft_issues": [],
+    "case_id": "CASE-00007"
+  },
+  {
+    "accounts": 12,
+    "total_usd": 45841.6,
+    "status": "waiting_for_review",
+    "transfer_ids": [
+      1970804,
+      1971456,
+      2047912,
+      2063844,
+      2075780,
+      2077611,
+      2094714,
+      2117217,
+      2144232,
+      2147817,
+      2153969,
+      2169283,
+      2170647,
+      2176449,
+      2183496,
+      2226137,
+      2235106,
+      2235293,
+      2267030,
+      2290740,
+      2292134,
+      2298862,
+      2308417,
+      2363967,
+      2364168,
+      2382545,
+      2385387,
+      2385487,
+      2495416,
+      2766793,
+      2861948,
+      2898241
+    ],
+    "evidence": [
+      {
+        "id": "E1",
+        "kind": "activity",
+        "facts": {
+          "withdrawals": 32,
+          "total_usd": 45841.6,
+          "accounts": 12
+        }
+      },
+      {
+        "id": "E2",
+        "kind": "window",
+        "facts": {
+          "first": "2026-05-02",
+          "last": "2026-06-22"
+        }
+      },
+      {
+        "id": "E3",
+        "kind": "rules",
+        "facts": {
+          "shared_destination": 32,
+          "linked_to_confirmed_fraud": 24,
+          "shared_device": 17,
+          "unseasoned_funds": 13
+        }
+      },
+      {
+        "id": "E4",
+        "kind": "links",
+        "facts": {
+          "payout_banks": 2,
+          "devices": 11,
+          "most_accounts_on_one_bank": 9
+        }
+      },
+      {
+        "id": "E5",
+        "kind": "history",
+        "facts": {
+          "earlier_confirmed_links": 13,
+          "failed_logins_24h": 1
+        }
+      }
+    ],
+    "summary": "12 account(s) requested 32 withdrawal(s) worth $45,841.60 [E1].\nThe activity ran from 2026-05-02 to 2026-06-22 [E2].\nRules that held the money: shared destination (32), linked to confirmed fraud (24), shared device (17), unseasoned funds (13) [E3].\nThe money was headed to 2 bank account(s) from 11 device(s) [E4].\nThese accounts share a bank or device with 13 earlier confirmed account(s) [E5].",
+    "drafter": "template_draft",
+    "rejected_draft_issues": [],
+    "case_id": "CASE-00008"
+  },
+  {
+    "accounts": 7,
+    "total_usd": 45707.19,
+    "status": "waiting_for_review",
+    "transfer_ids": [
+      2859212,
+      2862517,
+      2875317,
+      2885208,
+      2886036,
+      2888302,
+      2900760,
+      2901179,
+      2901718,
+      2917227,
+      2921608,
+      2923761,
+      2924721,
+      2925887,
+      2926767,
+      2927252,
+      2928313,
+      2931187,
+      2937384,
+      2940981,
+      2942491,
+      2942562,
+      2951497,
+      2955921,
+      2969765,
+      2969766,
+      2977784,
+      2984649,
+      3014643
+    ],
+    "evidence": [
+      {
+        "id": "E1",
+        "kind": "activity",
+        "facts": {
+          "withdrawals": 29,
+          "total_usd": 45707.19,
+          "accounts": 7
+        }
+      },
+      {
+        "id": "E2",
+        "kind": "window",
+        "facts": {
+          "first": "2026-06-20",
+          "last": "2026-06-28"
+        }
+      },
+      {
+        "id": "E3",
+        "kind": "rules",
+        "facts": {
+          "shared_destination": 29,
+          "shared_device": 22,
+          "unseasoned_funds": 10,
+          "linked_to_confirmed_fraud": 3,
+          "account_takeover": 2
+        }
+      },
+      {
+        "id": "E4",
+        "kind": "links",
+        "facts": {
+          "payout_banks": 1,
+          "devices": 6,
+          "most_accounts_on_one_bank": 7
+        }
+      },
+      {
+        "id": "E5",
+        "kind": "history",
+        "facts": {
+          "earlier_confirmed_links": 2,
+          "failed_logins_24h": 4
+        }
+      }
+    ],
+    "summary": "7 account(s) requested 29 withdrawal(s) worth $45,707.19 [E1].\nThe activity ran from 2026-06-20 to 2026-06-28 [E2].\nRules that held the money: shared destination (29), shared device (22), unseasoned funds (10), linked to confirmed fraud (3), account takeover (2) [E3].\nThe money was headed to 1 bank account(s) from 6 device(s) [E4].\nThese accounts share a bank or device with 2 earlier confirmed account(s) [E5].",
+    "drafter": "template_draft",
+    "rejected_draft_issues": [],
+    "case_id": "CASE-00009"
+  },
+  {
+    "accounts": 10,
+    "total_usd": 45541.84,
+    "status": "waiting_for_review",
+    "transfer_ids": [
+      2065348,
+      2325205,
+      2810803,
+      2821259,
+      2821755,
+      2841929,
+      2849114,
+      2854818,
+      2863756,
+      2865448,
+      2874050,
+      2878985,
+      2882110,
+      2896345,
+      2905014,
+      2910277,
+      2914477,
+      2915908,
+      2922835,
+      2926479,
+      2927278,
+      2937469,
+      2947577,
+      2951350,
+      2952770,
+      2964540,
+      2967007,
+      2967176,
+      2971046,
+      2971928,
+      2984893,
+      2985240,
+      2992522,
+      2998949,
+      3005678,
+      3006093
+    ],
+    "evidence": [
+      {
+        "id": "E1",
+        "kind": "activity",
+        "facts": {
+          "withdrawals": 36,
+          "total_usd": 45541.84,
+          "accounts": 10
+        }
+      },
+      {
+        "id": "E2",
+        "kind": "window",
+        "facts": {
+          "first": "2026-05-08",
+          "last": "2026-06-28"
+        }
+      },
+      {
+        "id": "E3",
+        "kind": "rules",
+        "facts": {
+          "shared_destination": 28,
+          "shared_device": 21,
+          "unseasoned_funds": 15,
+          "linked_to_confirmed_fraud": 9,
+          "account_takeover": 3
+        }
+      },
+      {
+        "id": "E4",
+        "kind": "links",
+        "facts": {
+          "payout_banks": 4,
+          "devices": 9,
+          "most_accounts_on_one_bank": 8
+        }
+      },
+      {
+        "id": "E5",
+        "kind": "history",
+        "facts": {
+          "earlier_confirmed_links": 4,
+          "failed_logins_24h": 7
+        }
+      }
+    ],
+    "summary": "10 account(s) requested 36 withdrawal(s) worth $45,541.84 [E1].\nThe activity ran from 2026-05-08 to 2026-06-28 [E2].\nRules that held the money: shared destination (28), shared device (21), unseasoned funds (15), linked to confirmed fraud (9), account takeover (3) [E3].\nThe money was headed to 4 bank account(s) from 9 device(s) [E4].\nThese accounts share a bank or device with 4 earlier confirmed account(s) [E5].",
+    "drafter": "template_draft",
+    "rejected_draft_issues": [],
+    "case_id": "CASE-00010"
+  },
+  {
+    "accounts": 8,
+    "total_usd": 42512.77,
+    "status": "waiting_for_review",
+    "transfer_ids": [
+      2182391,
+      2188343,
+      2240467,
+      2241197,
+      2280951,
+      2294226,
+      2300588,
+      2302992,
+      2335916,
+      2344837,
+      2356895,
+      2376352,
+      2404604,
+      2409950,
+      2422301,
+      2429481,
+      2463395,
+      2485381,
+      2500148,
+      2504016,
+      2523644,
+      2540822,
+      2558524,
+      2588742,
+      2592673,
+      2615167,
+      2618403,
+      2637027,
+      2654429
+    ],
+    "evidence": [
+      {
+        "id": "E1",
+        "kind": "activity",
+        "facts": {
+          "withdrawals": 29,
+          "total_usd": 42512.77,
+          "accounts": 8
+        }
+      },
+      {
+        "id": "E2",
+        "kind": "window",
+        "facts": {
+          "first": "2026-05-14",
+          "last": "2026-06-09"
+        }
+      },
+      {
+        "id": "E3",
+        "kind": "rules",
+        "facts": {
+          "shared_destination": 29,
+          "shared_device": 22,
+          "linked_to_confirmed_fraud": 21,
+          "unseasoned_funds": 12
+        }
+      },
+      {
+        "id": "E4",
+        "kind": "links",
+        "facts": {
+          "payout_banks": 1,
+          "devices": 5,
+          "most_accounts_on_one_bank": 8
+        }
+      },
+      {
+        "id": "E5",
+        "kind": "history",
+        "facts": {
+          "earlier_confirmed_links": 13,
+          "failed_logins_24h": 1
+        }
+      }
+    ],
+    "summary": "8 account(s) requested 29 withdrawal(s) worth $42,512.77 [E1].\nThe activity ran from 2026-05-14 to 2026-06-09 [E2].\nRules that held the money: shared destination (29), shared device (22), linked to confirmed fraud (21), unseasoned funds (12) [E3].\nThe money was headed to 1 bank account(s) from 5 device(s) [E4].\nThese accounts share a bank or device with 13 earlier confirmed account(s) [E5].",
+    "drafter": "template_draft",
+    "rejected_draft_issues": [],
+    "case_id": "CASE-00011"
+  },
+  {
+    "accounts": 10,
+    "total_usd": 42496.25,
+    "status": "waiting_for_review",
+    "transfer_ids": [
+      2618203,
+      2627453,
+      2657015,
+      2662626,
+      2681897,
+      2686299,
+      2704781,
+      2725324,
+      2727228,
+      2728240,
+      2739388,
+      2747160,
+      2755408,
+      2776800,
+      2783843,
+      2787923,
+      2805006,
+      2807687,
+      2817184,
+      2847657,
+      2883010,
+      2892153,
+      2911948,
+      2920216,
+      2930231,
+      2939832,
+      2944614,
+      2947541,
+      2957200,
+      2966508,
+      2968856,
+      2982627,
+      3007541
+    ],
+    "evidence": [
+      {
+        "id": "E1",
+        "kind": "activity",
+        "facts": {
+          "withdrawals": 33,
+          "total_usd": 42496.25,
+          "accounts": 10
+        }
+      },
+      {
+        "id": "E2",
+        "kind": "window",
+        "facts": {
+          "first": "2026-06-07",
+          "last": "2026-06-28"
+        }
+      },
+      {
+        "id": "E3",
+        "kind": "rules",
+        "facts": {
+          "linked_to_confirmed_fraud": 25,
+          "shared_destination": 23,
+          "shared_device": 23,
+          "unseasoned_funds": 12
+        }
+      },
+      {
+        "id": "E4",
+        "kind": "links",
+        "facts": {
+          "payout_banks": 2,
+          "devices": 5,
+          "most_accounts_on_one_bank": 7
+        }
+      },
+      {
+        "id": "E5",
+        "kind": "history",
+        "facts": {
+          "earlier_confirmed_links": 8,
+          "failed_logins_24h": 1
+        }
+      }
+    ],
+    "summary": "10 account(s) requested 33 withdrawal(s) worth $42,496.25 [E1].\nThe activity ran from 2026-06-07 to 2026-06-28 [E2].\nRules that held the money: linked to confirmed fraud (25), shared destination (23), shared device (23), unseasoned funds (12) [E3].\nThe money was headed to 2 bank account(s) from 5 device(s) [E4].\nThese accounts share a bank or device with 8 earlier confirmed account(s) [E5].",
+    "drafter": "template_draft",
+    "rejected_draft_issues": [],
+    "case_id": "CASE-00012"
+  },
+  {
+    "accounts": 12,
+    "total_usd": 42389.88,
+    "status": "waiting_for_review",
+    "transfer_ids": [
+      2109294,
+      2126899,
+      2181935,
+      2183146,
+      2186257,
+      2186511,
+      2196310,
+      2200869,
+      2238907,
+      2296636,
+      2305200,
+      2313695,
+      2318195,
+      2331021,
+      2340532,
+      2344315,
+      2353286,
+      2391447,
+      2397996,
+      2403471,
+      2407545,
+      2457394,
+      2506997,
+      2514157,
+      2532528,
+      2532788,
+      2546200,
+      2548621,
+      2579434,
+      2618673
+    ],
+    "evidence": [
+      {
+        "id": "E1",
+        "kind": "activity",
+        "facts": {
+          "withdrawals": 30,
+          "total_usd": 42389.88,
+          "accounts": 12
+        }
+      },
+      {
+        "id": "E2",
+        "kind": "window",
+        "facts": {
+          "first": "2026-05-10",
+          "last": "2026-06-07"
+        }
+      },
+      {
+        "id": "E3",
+        "kind": "rules",
+        "facts": {
+          "shared_destination": 20,
+          "shared_device": 20,
+          "linked_to_confirmed_fraud": 15,
+          "unseasoned_funds": 10
+        }
+      },
+      {
+        "id": "E4",
+        "kind": "links",
+        "facts": {
+          "payout_banks": 2,
+          "devices": 7,
+          "most_accounts_on_one_bank": 7
+        }
+      },
+      {
+        "id": "E5",
+        "kind": "history",
+        "facts": {
+          "earlier_confirmed_links": 12,
+          "failed_logins_24h": 1
+        }
+      }
+    ],
+    "summary": "12 account(s) requested 30 withdrawal(s) worth $42,389.88 [E1].\nThe activity ran from 2026-05-10 to 2026-06-07 [E2].\nRules that held the money: shared destination (20), shared device (20), linked to confirmed fraud (15), unseasoned funds (10) [E3].\nThe money was headed to 2 bank account(s) from 7 device(s) [E4].\nThese accounts share a bank or device with 12 earlier confirmed account(s) [E5].",
+    "drafter": "template_draft",
+    "rejected_draft_issues": [],
+    "case_id": "CASE-00013"
+  },
+  {
+    "accounts": 12,
+    "total_usd": 42282.11,
+    "status": "waiting_for_review",
+    "transfer_ids": [
+      1938089,
+      1947938,
+      1948208,
+      1971360,
+      1981953,
+      2020624,
+      2057791,
+      2089479,
+      2097313,
+      2099208,
+      2103977,
+      2120121,
+      2123648,
+      2126855,
+      2132914,
+      2133650,
+      2176493,
+      2183513,
+      2197257,
+      2199996,
+      2214240,
+      2219674,
+      2252756,
+      2254384,
+      2292600,
+      2293267,
+      2304256,
+      2314246,
+      2316859,
+      2326803
+    ],
+    "evidence": [
+      {
+        "id": "E1",
+        "kind": "activity",
+        "facts": {
+          "withdrawals": 30,
+          "total_usd": 42282.11,
+          "accounts": 12
+        }
+      },
+      {
+        "id": "E2",
+        "kind": "window",
+        "facts": {
+          "first": "2026-05-01",
+          "last": "2026-05-22"
+        }
+      },
+      {
+        "id": "E3",
+        "kind": "rules",
+        "facts": {
+          "linked_to_confirmed_fraud": 27,
+          "shared_device": 20,
+          "shared_destination": 17,
+          "unseasoned_funds": 14,
+          "credential_burst": 2
+        }
+      },
+      {
+        "id": "E4",
+        "kind": "links",
+        "facts": {
+          "payout_banks": 2,
+          "devices": 8,
+          "most_accounts_on_one_bank": 7
+        }
+      },
+      {
+        "id": "E5",
+        "kind": "history",
+        "facts": {
+          "earlier_confirmed_links": 9,
+          "failed_logins_24h": 11
+        }
+      }
+    ],
+    "summary": "12 account(s) requested 30 withdrawal(s) worth $42,282.11 [E1].\nThe activity ran from 2026-05-01 to 2026-05-22 [E2].\nRules that held the money: linked to confirmed fraud (27), shared device (20), shared destination (17), unseasoned funds (14), credential burst (2) [E3].\nThe money was headed to 2 bank account(s) from 8 device(s) [E4].\nThese accounts share a bank or device with 9 earlier confirmed account(s) [E5].",
+    "drafter": "template_draft",
+    "rejected_draft_issues": [],
+    "case_id": "CASE-00014"
+  },
+  {
+    "accounts": 11,
+    "total_usd": 41624.72,
+    "status": "waiting_for_review",
+    "transfer_ids": [
+      1960586,
+      1962278,
+      1968845,
+      1972734,
+      1991016,
+      1994575,
+      2004429,
+      2087443,
+      2100286,
+      2100485,
+      2133766,
+      2145359,
+      2156676,
+      2166337,
+      2174097,
+      2177454,
+      2184397,
+      2185004,
+      2192135,
+      2200346,
+      2201923,
+      2203942,
+      2219650,
+      2220201,
+      2228259,
+      2247204
+    ],
+    "evidence": [
+      {
+        "id": "E1",
+        "kind": "activity",
+        "facts": {
+          "withdrawals": 26,
+          "total_usd": 41624.72,
+          "accounts": 11
+        }
+      },
+      {
+        "id": "E2",
+        "kind": "window",
+        "facts": {
+          "first": "2026-05-02",
+          "last": "2026-05-18"
+        }
+      },
+      {
+        "id": "E3",
+        "kind": "rules",
+        "facts": {
+          "linked_to_confirmed_fraud": 23,
+          "shared_destination": 20,
+          "shared_device": 18,
+          "unseasoned_funds": 12
+        }
+      },
+      {
+        "id": "E4",
+        "kind": "links",
+        "facts": {
+          "payout_banks": 2,
+          "devices": 8,
+          "most_accounts_on_one_bank": 8
+        }
+      },
+      {
+        "id": "E5",
+        "kind": "history",
+        "facts": {
+          "earlier_confirmed_links": 12,
+          "failed_logins_24h": 1
+        }
+      }
+    ],
+    "summary": "11 account(s) requested 26 withdrawal(s) worth $41,624.72 [E1].\nThe activity ran from 2026-05-02 to 2026-05-18 [E2].\nRules that held the money: linked to confirmed fraud (23), shared destination (20), shared device (18), unseasoned funds (12) [E3].\nThe money was headed to 2 bank account(s) from 8 device(s) [E4].\nThese accounts share a bank or device with 12 earlier confirmed account(s) [E5].",
+    "drafter": "template_draft",
+    "rejected_draft_issues": [],
+    "case_id": "CASE-00015"
+  },
+  {
+    "accounts": 9,
+    "total_usd": 40507.11,
+    "status": "waiting_for_review",
+    "transfer_ids": [
+      1958346,
+      1963848,
+      1993326,
+      1994242,
+      2005537,
+      2009323,
+      2014029,
+      2034096,
+      2052001,
+      2065849,
+      2072781,
+      2078195,
+      2092359,
+      2105838,
+      2134014,
+      2147495,
+      2165001,
+      2203200,
+      2221506,
+      2234696,
+      2255134,
+      2275537,
+      2284509,
+      2292177,
+      2302074,
+      2663480,
+      2807982
+    ],
+    "evidence": [
+      {
+        "id": "E1",
+        "kind": "activity",
+        "facts": {
+          "withdrawals": 27,
+          "total_usd": 40507.11,
+          "accounts": 9
+        }
+      },
+      {
+        "id": "E2",
+        "kind": "window",
+        "facts": {
+          "first": "2026-05-02",
+          "last": "2026-06-17"
+        }
+      },
+      {
+        "id": "E3",
+        "kind": "rules",
+        "facts": {
+          "shared_destination": 25,
+          "linked_to_confirmed_fraud": 25,
+          "shared_device": 18,
+          "unseasoned_funds": 12
+        }
+      },
+      {
+        "id": "E4",
+        "kind": "links",
+        "facts": {
+          "payout_banks": 2,
+          "devices": 5,
+          "most_accounts_on_one_bank": 8
+        }
+      },
+      {
+        "id": "E5",
+        "kind": "history",
+        "facts": {
+          "earlier_confirmed_links": 10,
+          "failed_logins_24h": 1
+        }
+      }
+    ],
+    "summary": "9 account(s) requested 27 withdrawal(s) worth $40,507.11 [E1].\nThe activity ran from 2026-05-02 to 2026-06-17 [E2].\nRules that held the money: shared destination (25), linked to confirmed fraud (25), shared device (18), unseasoned funds (12) [E3].\nThe money was headed to 2 bank account(s) from 5 device(s) [E4].\nThese accounts share a bank or device with 10 earlier confirmed account(s) [E5].",
+    "drafter": "template_draft",
+    "rejected_draft_issues": [],
+    "case_id": "CASE-00016"
+  },
+  {
+    "accounts": 4,
+    "total_usd": 39401.0,
+    "status": "waiting_for_review",
+    "transfer_ids": [
+      2237808,
+      2239117,
+      2638861,
+      2640116,
+      2641824,
+      2661144,
+      2672196,
+      2682315,
+      2727382,
+      2750657
+    ],
+    "evidence": [
+      {
+        "id": "E1",
+        "kind": "activity",
+        "facts": {
+          "withdrawals": 10,
+          "total_usd": 39401.0,
+          "accounts": 4
+        }
+      },
+      {
+        "id": "E2",
+        "kind": "window",
+        "facts": {
+          "first": "2026-05-17",
+          "last": "2026-06-14"
+        }
+      },
+      {
+        "id": "E3",
+        "kind": "rules",
+        "facts": {
+          "linked_to_confirmed_fraud": 10,
+          "account_takeover": 6,
+          "credential_burst": 4
+        }
+      },
+      {
+        "id": "E4",
+        "kind": "links",
+        "facts": {
+          "payout_banks": 1,
+          "devices": 4,
+          "most_accounts_on_one_bank": 5
+        }
+      },
+      {
+        "id": "E5",
+        "kind": "history",
+        "facts": {
+          "earlier_confirmed_links": 2,
+          "failed_logins_24h": 14
+        }
+      }
+    ],
+    "summary": "4 account(s) requested 10 withdrawal(s) worth $39,401.00 [E1].\nThe activity ran from 2026-05-17 to 2026-06-14 [E2].\nRules that held the money: linked to confirmed fraud (10), account takeover (6), credential burst (4) [E3].\nThe money was headed to 1 bank account(s) from 4 device(s) [E4].\nThese accounts share a bank or device with 2 earlier confirmed account(s) [E5].",
+    "drafter": "template_draft",
+    "rejected_draft_issues": [],
+    "case_id": "CASE-00017"
+  },
+  {
+    "accounts": 6,
+    "total_usd": 36541.36,
+    "status": "waiting_for_review",
+    "transfer_ids": [
+      2785741,
+      2789458,
+      2806295,
+      2840977,
+      2844824,
+      2845781,
+      2855833,
+      2865441,
+      2889781,
+      2903238,
+      2911642,
+      2918389,
+      2930507,
+      2953610,
+      2960199,
+      2977367,
+      2989473,
+      2999517,
+      2999952
+    ],
+    "evidence": [
+      {
+        "id": "E1",
+        "kind": "activity",
+        "facts": {
+          "withdrawals": 19,
+          "total_usd": 36541.36,
+          "accounts": 6
+        }
+      },
+      {
+        "id": "E2",
+        "kind": "window",
+        "facts": {
+          "first": "2026-06-16",
+          "last": "2026-06-27"
+        }
+      },
+      {
+        "id": "E3",
+        "kind": "rules",
+        "facts": {
+          "shared_destination": 19,
+          "shared_device": 12,
+          "unseasoned_funds": 7,
+          "linked_to_confirmed_fraud": 6
+        }
+      },
+      {
+        "id": "E4",
+        "kind": "links",
+        "facts": {
+          "payout_banks": 1,
+          "devices": 4,
+          "most_accounts_on_one_bank": 6
+        }
+      },
+      {
+        "id": "E5",
+        "kind": "history",
+        "facts": {
+          "earlier_confirmed_links": 2,
+          "failed_logins_24h": 1
+        }
+      }
+    ],
+    "summary": "6 account(s) requested 19 withdrawal(s) worth $36,541.36 [E1].\nThe activity ran from 2026-06-16 to 2026-06-27 [E2].\nRules that held the money: shared destination (19), shared device (12), unseasoned funds (7), linked to confirmed fraud (6) [E3].\nThe money was headed to 1 bank account(s) from 4 device(s) [E4].\nThese accounts share a bank or device with 2 earlier confirmed account(s) [E5].",
+    "drafter": "template_draft",
+    "rejected_draft_issues": [],
+    "case_id": "CASE-00018"
+  },
+  {
+    "accounts": 3,
+    "total_usd": 36078.83,
+    "status": "waiting_for_review",
+    "transfer_ids": [
+      1946453,
+      2002656,
+      2029882,
+      2204616
+    ],
+    "evidence": [
+      {
+        "id": "E1",
+        "kind": "activity",
+        "facts": {
+          "withdrawals": 4,
+          "total_usd": 36078.83,
+          "accounts": 3
+        }
+      },
+      {
+        "id": "E2",
+        "kind": "window",
+        "facts": {
+          "first": "2026-05-01",
+          "last": "2026-05-16"
+        }
+      },
+      {
+        "id": "E3",
+        "kind": "rules",
+        "facts": {
+          "shared_destination": 4
+        }
+      },
+      {
+        "id": "E4",
+        "kind": "links",
+        "facts": {
+          "payout_banks": 1,
+          "devices": 3,
+          "most_accounts_on_one_bank": 6
+        }
+      },
+      {
+        "id": "E5",
+        "kind": "history",
+        "facts": {
+          "earlier_confirmed_links": 0,
+          "failed_logins_24h": 1
+        }
+      }
+    ],
+    "summary": "3 account(s) requested 4 withdrawal(s) worth $36,078.83 [E1].\nThe activity ran from 2026-05-01 to 2026-05-16 [E2].\nRules that held the money: shared destination (4) [E3].\nThe money was headed to 1 bank account(s) from 3 device(s) [E4].",
+    "drafter": "template_draft",
+    "rejected_draft_issues": [],
+    "case_id": "CASE-00019"
+  },
+  {
+    "accounts": 7,
+    "total_usd": 35913.86,
+    "status": "waiting_for_review",
+    "transfer_ids": [
+      2524732,
+      2545550,
+      2567632,
+      2576240,
+      2641234,
+      2666898,
+      2689378,
+      2700345,
+      2712988,
+      2731993,
+      2762414,
+      2783093,
+      2799863,
+      2806762,
+      2848294,
+      2855011,
+      2855155,
+      2901216,
+      2901711,
+      2924174,
+      2966676,
+      2968302,
+      2989038,
+      2993772,
+      2994664
+    ],
+    "evidence": [
+      {
+        "id": "E1",
+        "kind": "activity",
+        "facts": {
+          "withdrawals": 25,
+          "total_usd": 35913.86,
+          "accounts": 7
+        }
+      },
+      {
+        "id": "E2",
+        "kind": "window",
+        "facts": {
+          "first": "2026-06-02",
+          "last": "2026-06-27"
+        }
+      },
+      {
+        "id": "E3",
+        "kind": "rules",
+        "facts": {
+          "shared_destination": 25,
+          "linked_to_confirmed_fraud": 19,
+          "shared_device": 16,
+          "unseasoned_funds": 13
+        }
+      },
+      {
+        "id": "E4",
+        "kind": "links",
+        "facts": {
+          "payout_banks": 1,
+          "devices": 4,
+          "most_accounts_on_one_bank": 7
+        }
+      },
+      {
+        "id": "E5",
+        "kind": "history",
+        "facts": {
+          "earlier_confirmed_links": 9,
+          "failed_logins_24h": 1
+        }
+      }
+    ],
+    "summary": "7 account(s) requested 25 withdrawal(s) worth $35,913.86 [E1].\nThe activity ran from 2026-06-02 to 2026-06-27 [E2].\nRules that held the money: shared destination (25), linked to confirmed fraud (19), shared device (16), unseasoned funds (13) [E3].\nThe money was headed to 1 bank account(s) from 4 device(s) [E4].\nThese accounts share a bank or device with 9 earlier confirmed account(s) [E5].",
+    "drafter": "template_draft",
+    "rejected_draft_issues": [],
+    "case_id": "CASE-00020"
+  },
+  {
+    "accounts": 9,
+    "total_usd": 35644.35,
+    "status": "waiting_for_review",
+    "transfer_ids": [
+      2217261,
+      2263089,
+      2310031,
+      2345272,
+      2369922,
+      2379725,
+      2392229,
+      2396324,
+      2400171,
+      2423196,
+      2425544,
+      2440882,
+      2449552,
+      2454628,
+      2473322,
+      2479721,
+      2535639,
+      2544642,
+      2549920,
+      2567634,
+      2583257,
+      2605914,
+      2629328,
+      2652643,
+      2661337,
+      2675809,
+      2682716,
+      2700498
+    ],
+    "evidence": [
+      {
+        "id": "E1",
+        "kind": "activity",
+        "facts": {
+          "withdrawals": 28,
+          "total_usd": 35644.35,
+          "accounts": 9
+        }
+      },
+      {
+        "id": "E2",
+        "kind": "window",
+        "facts": {
+          "first": "2026-05-16",
+          "last": "2026-06-12"
+        }
+      },
+      {
+        "id": "E3",
+        "kind": "rules",
+        "facts": {
+          "shared_destination": 28,
+          "shared_device": 24,
+          "linked_to_confirmed_fraud": 22,
+          "unseasoned_funds": 14
+        }
+      },
+      {
+        "id": "E4",
+        "kind": "links",
+        "facts": {
+          "payout_banks": 1,
+          "devices": 2,
+          "most_accounts_on_one_bank": 9
+        }
+      },
+      {
+        "id": "E5",
+        "kind": "history",
+        "facts": {
+          "earlier_confirmed_links": 11,
+          "failed_logins_24h": 1
+        }
+      }
+    ],
+    "summary": "9 account(s) requested 28 withdrawal(s) worth $35,644.35 [E1].\nThe activity ran from 2026-05-16 to 2026-06-12 [E2].\nRules that held the money: shared destination (28), shared device (24), linked to confirmed fraud (22), unseasoned funds (14) [E3].\nThe money was headed to 1 bank account(s) from 2 device(s) [E4].\nThese accounts share a bank or device with 11 earlier confirmed account(s) [E5].",
+    "drafter": "template_draft",
+    "rejected_draft_issues": [],
+    "case_id": "CASE-00021"
+  },
+  {
+    "accounts": 6,
+    "total_usd": 34451.05,
+    "status": "waiting_for_review",
+    "transfer_ids": [
+      2406361,
+      2409058,
+      2409932,
+      2448059,
+      2448203,
+      2593267,
+      2609388,
+      2617296,
+      2623850,
+      2640863,
+      2651934,
+      2665017,
+      2680405,
+      2684833,
+      2687542,
+      2700874,
+      2719734,
+      2720242,
+      2803990,
+      2839753,
+      2841107,
+      2874714,
+      2881137,
+      2889512,
+      2898738
+    ],
+    "evidence": [
+      {
+        "id": "E1",
+        "kind": "activity",
+        "facts": {
+          "withdrawals": 25,
+          "total_usd": 34451.05,
+          "accounts": 6
+        }
+      },
+      {
+        "id": "E2",
+        "kind": "window",
+        "facts": {
+          "first": "2026-05-27",
+          "last": "2026-06-22"
+        }
+      },
+      {
+        "id": "E3",
+        "kind": "rules",
+        "facts": {
+          "shared_destination": 25,
+          "linked_to_confirmed_fraud": 20,
+          "shared_device": 19,
+          "unseasoned_funds": 9
+        }
+      },
+      {
+        "id": "E4",
+        "kind": "links",
+        "facts": {
+          "payout_banks": 1,
+          "devices": 4,
+          "most_accounts_on_one_bank": 6
+        }
+      },
+      {
+        "id": "E5",
+        "kind": "history",
+        "facts": {
+          "earlier_confirmed_links": 10,
+          "failed_logins_24h": 0
+        }
+      }
+    ],
+    "summary": "6 account(s) requested 25 withdrawal(s) worth $34,451.05 [E1].\nThe activity ran from 2026-05-27 to 2026-06-22 [E2].\nRules that held the money: shared destination (25), linked to confirmed fraud (20), shared device (19), unseasoned funds (9) [E3].\nThe money was headed to 1 bank account(s) from 4 device(s) [E4].\nThese accounts share a bank or device with 10 earlier confirmed account(s) [E5].",
+    "drafter": "template_draft",
+    "rejected_draft_issues": [],
+    "case_id": "CASE-00022"
+  },
+  {
+    "accounts": 10,
+    "total_usd": 33671.29,
+    "status": "waiting_for_review",
+    "transfer_ids": [
+      1944908,
+      1966232,
+      1972333,
+      1979288,
+      2001798,
+      2004600,
+      2011875,
+      2021395,
+      2022703,
+      2025653,
+      2047614,
+      2059482,
+      2075347,
+      2091459,
+      2097139,
+      2101564,
+      2152429,
+      2188978,
+      2189634,
+      2194324,
+      2207333,
+      2207780,
+      2209308
+    ],
+    "evidence": [
+      {
+        "id": "E1",
+        "kind": "activity",
+        "facts": {
+          "withdrawals": 23,
+          "total_usd": 33671.29,
+          "accounts": 10
+        }
+      },
+      {
+        "id": "E2",
+        "kind": "window",
+        "facts": {
+          "first": "2026-05-01",
+          "last": "2026-05-16"
+        }
+      },
+      {
+        "id": "E3",
+        "kind": "rules",
+        "facts": {
+          "linked_to_confirmed_fraud": 22,
+          "shared_device": 19,
+          "shared_destination": 15,
+          "unseasoned_funds": 14
+        }
+      },
+      {
+        "id": "E4",
+        "kind": "links",
+        "facts": {
+          "payout_banks": 2,
+          "devices": 5,
+          "most_accounts_on_one_bank": 7
+        }
+      },
+      {
+        "id": "E5",
+        "kind": "history",
+        "facts": {
+          "earlier_confirmed_links": 13,
+          "failed_logins_24h": 1
+        }
+      }
+    ],
+    "summary": "10 account(s) requested 23 withdrawal(s) worth $33,671.29 [E1].\nThe activity ran from 2026-05-01 to 2026-05-16 [E2].\nRules that held the money: linked to confirmed fraud (22), shared device (19), shared destination (15), unseasoned funds (14) [E3].\nThe money was headed to 2 bank account(s) from 5 device(s) [E4].\nThese accounts share a bank or device with 13 earlier confirmed account(s) [E5].",
+    "drafter": "template_draft",
+    "rejected_draft_issues": [],
+    "case_id": "CASE-00023"
+  },
+  {
+    "accounts": 10,
+    "total_usd": 33181.29,
+    "status": "waiting_for_review",
+    "transfer_ids": [
+      2803081,
+      2803806,
+      2817435,
+      2819151,
+      2855888,
+      2856596,
+      2861279,
+      2863484,
+      2874440,
+      2877146,
+      2903277,
+      2910358,
+      2914709,
+      2921884,
+      2925766,
+      2947543,
+      2949218,
+      2957878,
+      2976953,
+      2979024,
+      2981470,
+      3008864,
+      3015078,
+      3025193
+    ],
+    "evidence": [
+      {
+        "id": "E1",
+        "kind": "activity",
+        "facts": {
+          "withdrawals": 24,
+          "total_usd": 33181.29,
+          "accounts": 10
+        }
+      },
+      {
+        "id": "E2",
+        "kind": "window",
+        "facts": {
+          "first": "2026-06-17",
+          "last": "2026-06-29"
+        }
+      },
+      {
+        "id": "E3",
+        "kind": "rules",
+        "facts": {
+          "shared_device": 16,
+          "shared_destination": 14,
+          "linked_to_confirmed_fraud": 13,
+          "unseasoned_funds": 10
+        }
+      },
+      {
+        "id": "E4",
+        "kind": "links",
+        "facts": {
+          "payout_banks": 2,
+          "devices": 5,
+          "most_accounts_on_one_bank": 6
+        }
+      },
+      {
+        "id": "E5",
+        "kind": "history",
+        "facts": {
+          "earlier_confirmed_links": 5,
+          "failed_logins_24h": 1
+        }
+      }
+    ],
+    "summary": "10 account(s) requested 24 withdrawal(s) worth $33,181.29 [E1].\nThe activity ran from 2026-06-17 to 2026-06-29 [E2].\nRules that held the money: shared device (16), shared destination (14), linked to confirmed fraud (13), unseasoned funds (10) [E3].\nThe money was headed to 2 bank account(s) from 5 device(s) [E4].\nThese accounts share a bank or device with 5 earlier confirmed account(s) [E5].",
+    "drafter": "template_draft",
+    "rejected_draft_issues": [],
+    "case_id": "CASE-00024"
+  },
+  {
+    "accounts": 9,
+    "total_usd": 33123.46,
+    "status": "waiting_for_review",
+    "transfer_ids": [
+      1968428,
+      1978230,
+      1989988,
+      1999042,
+      2010566,
+      2030296,
+      2030975,
+      2036313,
+      2037684,
+      2044765,
+      2061164,
+      2067747,
+      2107629,
+      2118962,
+      2175273,
+      2175811,
+      2177093,
+      2201814,
+      2214567,
+      2246302,
+      2731048,
+      2747404,
+      2992394
+    ],
+    "evidence": [
+      {
+        "id": "E1",
+        "kind": "activity",
+        "facts": {
+          "withdrawals": 23,
+          "total_usd": 33123.46,
+          "accounts": 9
+        }
+      },
+      {
+        "id": "E2",
+        "kind": "window",
+        "facts": {
+          "first": "2026-05-02",
+          "last": "2026-06-27"
+        }
+      },
+      {
+        "id": "E3",
+        "kind": "rules",
+        "facts": {
+          "linked_to_confirmed_fraud": 23,
+          "shared_destination": 20,
+          "shared_device": 13,
+          "unseasoned_funds": 7
+        }
+      },
+      {
+        "id": "E4",
+        "kind": "links",
+        "facts": {
+          "payout_banks": 2,
+          "devices": 8,
+          "most_accounts_on_one_bank": 9
+        }
+      },
+      {
+        "id": "E5",
+        "kind": "history",
+        "facts": {
+          "earlier_confirmed_links": 12,
+          "failed_logins_24h": 1
+        }
+      }
+    ],
+    "summary": "9 account(s) requested 23 withdrawal(s) worth $33,123.46 [E1].\nThe activity ran from 2026-05-02 to 2026-06-27 [E2].\nRules that held the money: linked to confirmed fraud (23), shared destination (20), shared device (13), unseasoned funds (7) [E3].\nThe money was headed to 2 bank account(s) from 8 device(s) [E4].\nThese accounts share a bank or device with 12 earlier confirmed account(s) [E5].",
+    "drafter": "template_draft",
+    "rejected_draft_issues": [],
+    "case_id": "CASE-00025"
+  }
+]

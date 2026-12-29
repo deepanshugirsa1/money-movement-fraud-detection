@@ -1,0 +1,155 @@
+{
+  "data": {
+    "seed": 42,
+    "accounts": 400000,
+    "transfers_delivered": 3045995,
+    "transfers_unique": 3038703,
+    "duplicates_planted": 6077,
+    "broken_planted": 1215,
+    "logins": 5339430,
+    "withdrawals": 891707,
+    "fraud_withdrawals": 8228,
+    "fraud_rate_pct": 0.923,
+    "events_total": 8403952
+  },
+  "thresholds": [
+    {
+      "rule": "account_takeover",
+      "params": {
+        "max_device_age_hours": 72,
+        "max_bank_age_hours": 48,
+        "min_amount_usd": 500
+      }
+    },
+    {
+      "rule": "unseasoned_funds",
+      "params": {
+        "min_unsettled_share": 0.5,
+        "max_hours_since_deposit": 96,
+        "max_account_age_days": 100000,
+        "max_bank_age_hours": 720,
+        "min_amount_usd": 250
+      }
+    },
+    {
+      "rule": "linked_to_confirmed_fraud",
+      "params": {
+        "min_confirmed_links": 1
+      }
+    },
+    {
+      "rule": "shared_destination",
+      "params": {
+        "min_accounts_on_bank": 6
+      }
+    },
+    {
+      "rule": "credential_burst",
+      "params": {
+        "min_failed_logins": 3,
+        "max_device_age_hours": 72
+      }
+    },
+    {
+      "rule": "shared_device",
+      "params": {
+        "min_accounts_on_device": 4
+      }
+    }
+  ],
+  "score": {
+    "tuning": {
+      "starting": {
+        "held": 43625,
+        "fraud_caught": 2961,
+        "good_held": 40664,
+        "precision": 0.0679,
+        "recall": 0.9433,
+        "good_held_per_1000": 123.82,
+        "fraud_usd_stopped": 4710260.76,
+        "fraud_usd_total": 5051921.51,
+        "usd_recall": 0.9324,
+        "net_usd": 3344660.76
+      },
+      "tuned": {
+        "held": 5359,
+        "fraud_caught": 2392,
+        "good_held": 2967,
+        "precision": 0.4464,
+        "recall": 0.762,
+        "good_held_per_1000": 9.03,
+        "fraud_usd_stopped": 4158576.91,
+        "fraud_usd_total": 5051921.51,
+        "usd_recall": 0.8232,
+        "net_usd": 4041529.91
+      }
+    },
+    "holdout": {
+      "starting": {
+        "held": 41575,
+        "fraud_caught": 2962,
+        "good_held": 38613,
+        "precision": 0.0712,
+        "recall": 0.9664,
+        "good_held_per_1000": 120.04,
+        "fraud_usd_stopped": 4547670.15,
+        "fraud_usd_total": 4750641.21,
+        "usd_recall": 0.9573,
+        "net_usd": 3249745.15
+      },
+      "tuned": {
+        "held": 5179,
+        "fraud_caught": 2417,
+        "good_held": 2762,
+        "precision": 0.4667,
+        "recall": 0.7886,
+        "good_held_per_1000": 8.59,
+        "fraud_usd_stopped": 4053196.1,
+        "fraud_usd_total": 4750641.21,
+        "usd_recall": 0.8532,
+        "net_usd": 3942714.1
+      }
+    }
+  },
+  "checks": [
+    {
+      "check": "every_raw_row_accounted_for",
+      "passed": true,
+      "detail": "3045995 = 3038703 + 1215 + 6077"
+    },
+    {
+      "check": "reject_rate_in_limit",
+      "passed": true,
+      "detail": "1215 of 3045995"
+    },
+    {
+      "check": "one_decision_per_withdrawal",
+      "passed": true,
+      "detail": "891707 rows, 891707 ids, 891707 withdrawals"
+    },
+    {
+      "check": "money_ties_to_the_cent",
+      "passed": true,
+      "detail": "60237747461 vs 60237747461 cents"
+    },
+    {
+      "check": "no_feature_from_the_future",
+      "passed": true,
+      "detail": "0 rows"
+    },
+    {
+      "check": "every_hold_has_a_reason",
+      "passed": true,
+      "detail": "0 rows"
+    }
+  ],
+  "cases": {
+    "holdout_cases": 2810,
+    "holdout_holds": 5179,
+    "multi_account_cases": 253
+  },
+  "runtime_seconds": {
+    "features": 47.8,
+    "total": 75.3
+  }
+}

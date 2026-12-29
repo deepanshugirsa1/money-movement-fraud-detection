@@ -1,0 +1,13 @@
+period,rule,held,fraud_caught,good_held,precision,recall,fraud_usd_stopped,fraud_only_this_rule
+holdout,linked_to_confirmed_fraud,1364,1220,144,0.8944,0.398,2338970.85,106
+holdout,unseasoned_funds,2358,1226,1132,0.5199,0.4,1694725.89,779
+holdout,account_takeover,1269,590,679,0.4649,0.1925,1472049.83,39
+holdout,shared_destination,1437,805,632,0.5602,0.2626,1209886.24,84
+holdout,shared_device,733,633,100,0.8636,0.2065,901294.92,11
+holdout,credential_burst,334,222,112,0.6647,0.0724,556340.4,23
+tuning,account_takeover,1781,798,983,0.4481,0.2542,1971225.97,210
+tuning,linked_to_confirmed_fraud,1042,963,79,0.9242,0.3068,1864168.33,92
+tuning,unseasoned_funds,2390,1150,1240,0.4812,0.3664,1501835.5,715
+tuning,credential_burst,503,310,193,0.6163,0.0988,804658.97,42
+tuning,shared_device,602,537,65,0.892,0.1711,777894.5,31
+tuning,shared_destination,970,531,439,0.5474,0.1692,761482.93,48

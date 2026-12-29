@@ -1,0 +1,4 @@
+fraud_type,withdrawals,caught,recall,usd,usd_recall
+account_takeover,745,672,0.9020,1794979.84,0.9039
+deposit_abuse,1360,812,0.5971,1571647.14,0.691
+money_mule_ring,960,933,0.9719,1384014.23,0.9717
